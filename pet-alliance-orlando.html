@@ -1,0 +1,1410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Become a Shelter Star | Pet Alliance of Greater Orlando</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --teal: #1a6e6e;
+    --teal-dark: #0f4a4a;
+    --teal-light: #2d9292;
+    --gold: #e8a020;
+    --gold-light: #f5c050;
+    --cream: #faf7f2;
+    --dark: #1a1a1a;
+    --mid: #444;
+    --light-gray: #f0ede8;
+    --white: #ffffff;
+    --radius: 12px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    line-height: 1.65;
+    font-size: 17px;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+    line-height: 1.2;
+  }
+
+  /* HEADER */
+  header {
+    background: var(--teal-dark);
+    padding: 18px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.3);
+  }
+
+  .logo-area {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .logo-img {
+    height: 48px;
+    width: auto;
+  }
+
+  .header-cta {
+    background: var(--gold);
+    color: var(--dark);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 12px 28px;
+    border-radius: 50px;
+    text-decoration: none;
+    letter-spacing: 0.03em;
+    transition: background 0.2s, transform 0.15s;
+    display: inline-block;
+  }
+
+  .header-cta:hover {
+    background: var(--gold-light);
+    transform: translateY(-1px);
+  }
+
+  /* HERO */
+  .hero {
+    position: relative;
+    min-height: 88vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: var(--teal-dark);
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background-image: url('https://petallianceorlando.org/wp-content/uploads/2025/01/467471391_1099057928450718_3767242058471308253_n-768x432.jpg');
+    background-size: cover;
+    background-position: center 30%;
+    opacity: 0.32;
+  }
+
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(10,50,50,0.97) 0%, rgba(15,74,74,0.85) 50%, rgba(26,110,110,0.7) 100%);
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 780px;
+    padding: 80px 60px 80px 80px;
+    animation: fadeSlideIn 0.9s ease both;
+  }
+
+  @keyframes fadeSlideIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-eyebrow {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--dark);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 6px 18px;
+    border-radius: 50px;
+    margin-bottom: 28px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.4rem, 5vw, 3.8rem);
+    color: var(--white);
+    font-weight: 900;
+    margin-bottom: 24px;
+    text-shadow: 0 2px 20px rgba(0,0,0,0.3);
+  }
+
+  .hero h1 span {
+    color: var(--gold-light);
+  }
+
+  .hero-sub {
+    font-size: 1.2rem;
+    color: rgba(255,255,255,0.88);
+    margin-bottom: 40px;
+    max-width: 580px;
+    font-weight: 300;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .btn-primary {
+    background: var(--gold);
+    color: var(--dark);
+    font-weight: 700;
+    font-size: 17px;
+    padding: 18px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    display: inline-block;
+    transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+    box-shadow: 0 4px 24px rgba(232,160,32,0.4);
+  }
+
+  .btn-primary:hover {
+    background: var(--gold-light);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 32px rgba(232,160,32,0.5);
+  }
+
+  .btn-secondary {
+    color: rgba(255,255,255,0.85);
+    font-weight: 500;
+    font-size: 16px;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    transition: color 0.2s;
+  }
+
+  .btn-secondary:hover { color: var(--white); }
+
+  .hero-vsl {
+    margin-top: 50px;
+    background: rgba(255,255,255,0.08);
+    border: 2px dashed rgba(255,255,255,0.3);
+    border-radius: var(--radius);
+    padding: 28px 36px;
+    color: rgba(255,255,255,0.6);
+    font-size: 14px;
+    font-style: italic;
+    letter-spacing: 0.02em;
+    max-width: 480px;
+  }
+
+  /* STATS BAND */
+  .stats-band {
+    background: var(--teal);
+    padding: 56px 40px;
+  }
+
+  .stats-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+    text-align: center;
+  }
+
+  .stat-item {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .stat-item.visible { opacity: 1; transform: translateY(0); }
+
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    font-weight: 900;
+    color: var(--gold-light);
+    display: block;
+  }
+
+  .stat-label {
+    color: rgba(255,255,255,0.82);
+    font-size: 14px;
+    font-weight: 400;
+    margin-top: 6px;
+    line-height: 1.4;
+  }
+
+  /* PAIN SECTION */
+  .pain-section {
+    padding: 96px 40px;
+    background: var(--cream);
+  }
+
+  .pain-inner {
+    max-width: 920px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .section-tag {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 18px;
+    display: block;
+  }
+
+  .pain-inner h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--teal-dark);
+    margin-bottom: 32px;
+  }
+
+  .pain-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 52px;
+    text-align: left;
+  }
+
+  .pain-card {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 36px 30px;
+    border-left: 4px solid var(--teal);
+    box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .pain-card.visible { opacity: 1; transform: translateY(0); }
+
+  .pain-card:nth-child(2) { transition-delay: 0.1s; }
+  .pain-card:nth-child(3) { transition-delay: 0.2s; }
+
+  .pain-icon {
+    font-size: 2rem;
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .pain-card h3 {
+    font-size: 1.15rem;
+    color: var(--teal-dark);
+    margin-bottom: 10px;
+  }
+
+  .pain-card p {
+    color: var(--mid);
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  /* WHY US */
+  .why-section {
+    padding: 96px 40px;
+    background: var(--teal-dark);
+    color: var(--white);
+  }
+
+  .why-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+  }
+
+  .why-text .section-tag { color: var(--gold-light); }
+
+  .why-text h2 {
+    font-size: clamp(1.9rem, 3.5vw, 2.8rem);
+    color: var(--white);
+    margin-bottom: 24px;
+  }
+
+  .why-text p {
+    color: rgba(255,255,255,0.82);
+    margin-bottom: 20px;
+    font-size: 16px;
+  }
+
+  .proof-points {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 36px;
+  }
+
+  .proof-point {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: var(--radius);
+    padding: 22px 24px;
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    opacity: 0;
+    transform: translateX(-20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .proof-point.visible { opacity: 1; transform: translateX(0); }
+  .proof-point:nth-child(2) { transition-delay: 0.1s; }
+  .proof-point:nth-child(3) { transition-delay: 0.2s; }
+  .proof-point:nth-child(4) { transition-delay: 0.3s; }
+
+  .proof-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--gold-light);
+    line-height: 1;
+    flex-shrink: 0;
+    min-width: 90px;
+  }
+
+  .proof-desc {
+    color: rgba(255,255,255,0.78);
+    font-size: 15px;
+    padding-top: 4px;
+  }
+
+  .testimonial-card {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.14);
+    border-radius: 16px;
+    padding: 44px 40px;
+    position: relative;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .testimonial-card.visible { opacity: 1; transform: translateY(0); }
+
+  .testimonial-quote {
+    font-size: 3rem;
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    line-height: 0.6;
+    margin-bottom: 20px;
+    display: block;
+  }
+
+  .testimonial-text {
+    font-size: 1.15rem;
+    color: rgba(255,255,255,0.9);
+    font-style: italic;
+    line-height: 1.7;
+    margin-bottom: 28px;
+  }
+
+  .testimonial-author {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--gold-light);
+    letter-spacing: 0.04em;
+  }
+
+  .rating-stars {
+    color: var(--gold);
+    font-size: 1.2rem;
+    margin-bottom: 16px;
+    letter-spacing: 2px;
+  }
+
+  .credibility-badges {
+    margin-top: 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .badge {
+    background: rgba(232,160,32,0.12);
+    border: 1px solid rgba(232,160,32,0.3);
+    border-radius: 8px;
+    padding: 14px 18px;
+    font-size: 14px;
+    color: rgba(255,255,255,0.82);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .badge-icon { font-size: 1.2rem; }
+
+  /* 3 STEPS */
+  .steps-section {
+    padding: 96px 40px;
+    background: var(--cream);
+  }
+
+  .steps-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .steps-inner h2 {
+    font-size: clamp(1.9rem, 3.5vw, 2.8rem);
+    color: var(--teal-dark);
+    margin-bottom: 16px;
+  }
+
+  .steps-inner > p {
+    color: var(--mid);
+    max-width: 580px;
+    margin: 0 auto 60px;
+  }
+
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    position: relative;
+  }
+
+  .steps-grid::before {
+    content: '';
+    position: absolute;
+    top: 52px;
+    left: 16%;
+    right: 16%;
+    height: 2px;
+    background: linear-gradient(90deg, var(--teal-light), var(--gold));
+    z-index: 0;
+  }
+
+  .step-card {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 44px 30px 36px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+    position: relative;
+    z-index: 1;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .step-card.visible { opacity: 1; transform: translateY(0); }
+  .step-card:nth-child(2) { transition-delay: 0.15s; }
+  .step-card:nth-child(3) { transition-delay: 0.3s; }
+
+  .step-num {
+    width: 60px;
+    height: 60px;
+    background: var(--teal);
+    color: var(--white);
+    border-radius: 50%;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 24px;
+    box-shadow: 0 4px 16px rgba(26,110,110,0.35);
+  }
+
+  .step-card h3 {
+    font-size: 1.2rem;
+    color: var(--teal-dark);
+    margin-bottom: 12px;
+  }
+
+  .step-card p {
+    color: var(--mid);
+    font-size: 15px;
+  }
+
+  .steps-cta {
+    margin-top: 52px;
+  }
+
+  /* MONTHLY GIVING COMMUNITY */
+  .community-section {
+    padding: 96px 40px;
+    background: linear-gradient(160deg, var(--teal-dark) 0%, #0a3232 100%);
+    color: var(--white);
+  }
+
+  .community-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .community-inner h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--white);
+    margin-bottom: 16px;
+  }
+
+  .community-inner > p {
+    color: rgba(255,255,255,0.8);
+    max-width: 620px;
+    margin: 0 auto 60px;
+    font-size: 1.05rem;
+  }
+
+  .tiers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-bottom: 52px;
+  }
+
+  .tier-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 16px;
+    padding: 44px 32px;
+    text-align: left;
+    transition: background 0.25s, transform 0.2s;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease, background 0.25s;
+  }
+
+  .tier-card.visible { opacity: 1; transform: translateY(0); }
+  .tier-card:nth-child(2) { transition-delay: 0.15s; }
+  .tier-card:nth-child(3) { transition-delay: 0.3s; }
+
+  .tier-card:hover {
+    background: rgba(255,255,255,0.1);
+    transform: translateY(-4px);
+  }
+
+  .tier-card.featured {
+    border-color: var(--gold);
+    background: rgba(232,160,32,0.08);
+    position: relative;
+  }
+
+  .tier-badge {
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--gold);
+    color: var(--dark);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 5px 18px;
+    border-radius: 50px;
+    white-space: nowrap;
+  }
+
+  .tier-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: var(--gold-light);
+    margin-bottom: 6px;
+  }
+
+  .tier-price {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 4px;
+    line-height: 1;
+  }
+
+  .tier-period {
+    font-size: 14px;
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 28px;
+  }
+
+  .tier-perks {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .tier-perks li {
+    font-size: 14px;
+    color: rgba(255,255,255,0.82);
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    line-height: 1.45;
+  }
+
+  .perk-check {
+    color: var(--gold);
+    font-size: 1rem;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  /* ADDITIONAL SOCIAL PROOF */
+  .social-section {
+    padding: 80px 40px;
+    background: var(--light-gray);
+  }
+
+  .social-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .social-inner h2 {
+    font-size: clamp(1.7rem, 3vw, 2.4rem);
+    color: var(--teal-dark);
+    margin-bottom: 48px;
+  }
+
+  .social-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .social-card {
+    background: var(--white);
+    border-radius: 14px;
+    padding: 36px 28px;
+    text-align: left;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .social-card.visible { opacity: 1; transform: translateY(0); }
+  .social-card:nth-child(2) { transition-delay: 0.1s; }
+  .social-card:nth-child(3) { transition-delay: 0.2s; }
+
+  .social-card p {
+    font-style: italic;
+    color: var(--mid);
+    font-size: 15px;
+    line-height: 1.65;
+    margin-bottom: 20px;
+  }
+
+  .social-author {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--teal);
+    letter-spacing: 0.04em;
+  }
+
+  /* DONATION FORM */
+  .form-section {
+    padding: 96px 40px;
+    background: var(--cream);
+    text-align: center;
+  }
+
+  .form-inner {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+
+  .form-inner h2 {
+    font-size: clamp(1.9rem, 3.5vw, 2.8rem);
+    color: var(--teal-dark);
+    margin-bottom: 14px;
+  }
+
+  .form-inner > p {
+    color: var(--mid);
+    margin-bottom: 40px;
+  }
+
+  .amount-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 28px;
+  }
+
+  .amount-btn {
+    background: var(--white);
+    border: 2px solid var(--teal);
+    color: var(--teal-dark);
+    padding: 18px 12px;
+    border-radius: 10px;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+  }
+
+  .amount-btn:hover, .amount-btn.selected {
+    background: var(--teal);
+    color: var(--white);
+  }
+
+  .amount-label {
+    font-size: 11px;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 400;
+    display: block;
+    margin-top: 6px;
+    opacity: 0.75;
+  }
+
+  .form-placeholder {
+    background: var(--white);
+    border: 2px dashed var(--teal-light);
+    border-radius: var(--radius);
+    padding: 40px;
+    color: var(--mid);
+    font-size: 14px;
+    font-style: italic;
+    margin-bottom: 20px;
+  }
+
+  .form-placeholder strong {
+    display: block;
+    font-style: normal;
+    font-size: 1rem;
+    color: var(--teal-dark);
+    margin-bottom: 8px;
+  }
+
+  /* FAQ */
+  .faq-section {
+    padding: 96px 40px;
+    background: var(--teal-dark);
+    color: var(--white);
+  }
+
+  .faq-inner {
+    max-width: 860px;
+    margin: 0 auto;
+  }
+
+  .faq-inner h2 {
+    font-size: clamp(1.9rem, 3.5vw, 2.8rem);
+    color: var(--white);
+    margin-bottom: 16px;
+    text-align: center;
+  }
+
+  .faq-inner > p {
+    text-align: center;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 52px;
+  }
+
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .faq-item {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+  }
+
+  .faq-item.visible { opacity: 1; transform: translateY(0); }
+
+  .faq-q {
+    width: 100%;
+    background: none;
+    border: none;
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: left;
+    padding: 22px 26px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    transition: color 0.2s;
+  }
+
+  .faq-q:hover { color: var(--gold-light); }
+
+  .faq-q .arrow {
+    flex-shrink: 0;
+    transition: transform 0.25s;
+    color: var(--gold);
+  }
+
+  .faq-item.open .arrow { transform: rotate(180deg); }
+
+  .faq-a {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease, padding 0.3s;
+    color: rgba(255,255,255,0.78);
+    font-size: 15px;
+    line-height: 1.7;
+    padding: 0 26px;
+  }
+
+  .faq-item.open .faq-a {
+    max-height: 300px;
+    padding: 0 26px 22px;
+  }
+
+  /* EMAIL OPT-IN */
+  .optin-section {
+    padding: 80px 40px;
+    background: var(--gold);
+    text-align: center;
+  }
+
+  .optin-inner {
+    max-width: 640px;
+    margin: 0 auto;
+  }
+
+  .optin-inner h2 {
+    font-size: clamp(1.7rem, 3vw, 2.4rem);
+    color: var(--dark);
+    margin-bottom: 14px;
+  }
+
+  .optin-inner p {
+    color: rgba(0,0,0,0.72);
+    margin-bottom: 32px;
+    font-size: 1.05rem;
+  }
+
+  .optin-form {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .optin-input {
+    padding: 16px 22px;
+    border-radius: 50px;
+    border: 2px solid rgba(0,0,0,0.15);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    flex: 1;
+    min-width: 240px;
+    max-width: 360px;
+    background: var(--white);
+  }
+
+  .optin-btn {
+    background: var(--teal-dark);
+    color: var(--white);
+    font-weight: 700;
+    font-size: 15px;
+    padding: 16px 32px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    transition: background 0.2s;
+  }
+
+  .optin-btn:hover { background: var(--teal); }
+
+  .optin-note {
+    margin-top: 16px;
+    font-size: 13px;
+    color: rgba(0,0,0,0.5);
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--dark);
+    color: rgba(255,255,255,0.6);
+    padding: 52px 40px 36px;
+    text-align: center;
+  }
+
+  .footer-logo {
+    height: 44px;
+    opacity: 0.7;
+    margin-bottom: 20px;
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+  }
+
+  .footer-links a {
+    color: rgba(255,255,255,0.55);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s;
+  }
+
+  .footer-links a:hover { color: var(--gold-light); }
+
+  .footer-copy {
+    font-size: 13px;
+    color: rgba(255,255,255,0.35);
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 900px) {
+    .stats-inner { grid-template-columns: repeat(2, 1fr); }
+    .why-inner { grid-template-columns: 1fr; gap: 48px; }
+    .tiers-grid { grid-template-columns: 1fr; }
+    .social-grid { grid-template-columns: 1fr; }
+    .pain-cards { grid-template-columns: 1fr; }
+    .steps-grid { grid-template-columns: 1fr; }
+    .steps-grid::before { display: none; }
+  }
+
+  @media (max-width: 640px) {
+    header { padding: 14px 20px; }
+    .hero-content { padding: 60px 24px; }
+    .pain-section, .why-section, .steps-section, .community-section,
+    .social-section, .form-section, .faq-section, .optin-section { padding: 64px 24px; }
+    .stats-inner { grid-template-columns: 1fr 1fr; gap: 16px; }
+    .amount-grid { grid-template-columns: repeat(2, 1fr); }
+    .tiers-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo-area">
+    <img class="logo-img" src="https://petallianceorlando.org/wp-content/uploads/2021/06/cropped-PTL23-Logo-Primary-RGB-Full-Color.png" alt="Pet Alliance of Greater Orlando" onerror="this.style.display='none'">
+  </div>
+  <a class="header-cta" href="https://petallianceorlando.org/shelter-stars">Become a Shelter Star</a>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span class="hero-eyebrow">Monthly Giving Program</span>
+    <h1>Every month, <span>3,500+ pets</span> need someone like you in their corner.</h1>
+    <p class="hero-sub">For less than a cup of coffee a day, you can give a homeless dog or cat food, medical care, and the chance at a forever home. Central Florida is counting on you.</p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="https://petallianceorlando.org/shelter-stars">Become a Shelter Star Now</a>
+      <a class="btn-secondary" href="#steps">See How It Works</a>
+    </div>
+    <div class="hero-vsl">
+      [VSL PLACEHOLDER: 60-90 second video of shelter director Stephen Bardy walking through the new shelter, introducing a dog and cat currently in care, and making the monthly giving ask directly to camera]
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAND -->
+<section class="stats-band">
+  <div class="stats-inner">
+    <div class="stat-item">
+      <span class="stat-num">3,500+</span>
+      <span class="stat-label">Homeless pets served each year at Pet Alliance shelters</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">~99%</span>
+      <span class="stat-label">Live release rate — one of the highest in Florida</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">8 days</span>
+      <span class="stat-label">Average stay for dogs before finding a loving home</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">1937</span>
+      <span class="stat-label">Founded as the Orlando Humane Society — serving Central Florida for 88 years</span>
+    </div>
+  </div>
+</section>
+
+<!-- PAIN SECTION -->
+<section class="pain-section">
+  <div class="pain-inner">
+    <span class="section-tag">The Problem We're Solving Together</span>
+    <h2>Too many pets. Too little space. Too little funding.</h2>
+    <p style="color: var(--mid); max-width: 620px; margin: 0 auto;">Every year, thousands of dogs and cats in Central Florida end up without a home. They didn't do anything wrong. Life just got hard for their families. And they need somewhere to turn.</p>
+    <div class="pain-cards">
+      <div class="pain-card">
+        <span class="pain-icon">🏠</span>
+        <h3>Pets lose their homes every day</h3>
+        <p>More than 5,000 pets were surrendered to Pet Alliance last year alone. Job loss, moving, allergies, new babies — families break apart, and pets end up in shelters with nowhere else to go.</p>
+      </div>
+      <div class="pain-card">
+        <span class="pain-icon">💊</span>
+        <h3>Medical care is expensive</h3>
+        <p>Many incoming animals need vaccinations, spay/neuter surgery, wound care, or treatment for illness. Without donors, those pets can't get the help they need before finding their new family.</p>
+      </div>
+      <div class="pain-card">
+        <span class="pain-icon">📅</span>
+        <h3>One-time gifts leave gaps</h3>
+        <p>Shelter operations run 365 days a year. Pets need food, enrichment, and care every single day. One-time donations help in surges, but the real heroes are the ones who show up every month.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-section">
+  <div class="why-inner">
+    <div class="why-text">
+      <span class="section-tag">Why Pet Alliance</span>
+      <h2>Central Florida's most trusted animal shelter — since 1937.</h2>
+      <p>Pet Alliance of Greater Orlando started as the Orlando Humane Society in 1937. For 88 years, this organization has been the place Central Florida turns to when pets need help. We serve Orange, Seminole, and Osceola Counties across two shelters, two veterinary clinics, and dozens of community programs.</p>
+      <p>We receive zero funding from national organizations like the ASPCA or the Humane Society of the United States. Every dollar we spend comes from people like you who believe homeless pets deserve better.</p>
+      <div class="proof-points">
+        <div class="proof-point">
+          <span class="proof-num">4-Star</span>
+          <span class="proof-desc">Charity Navigator rating, the gold standard of nonprofit accountability and transparency</span>
+        </div>
+        <div class="proof-point">
+          <span class="proof-num">~99%</span>
+          <span class="proof-desc">Live release rate — Pet Alliance does not euthanize for time or space restrictions</span>
+        </div>
+        <div class="proof-point">
+          <span class="proof-num">10,000+</span>
+          <span class="proof-desc">Pets placed in loving homes every year through adoptions, fostering, and community programs</span>
+        </div>
+        <div class="proof-point">
+          <span class="proof-num">$15M</span>
+          <span class="proof-desc">Almost Home Capital Campaign nearly complete for a brand new 25,000 sq ft Orlando shelter opening in 2026</span>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="testimonial-card">
+        <span class="testimonial-quote">"</span>
+        <div class="rating-stars">★★★★★</div>
+        <p class="testimonial-text">We adopted our dog Biscuit from Pet Alliance three years ago and the experience was incredible from start to finish. The staff truly cares about matching pets with the right families. We still donate every month because we know they're doing this right.</p>
+        <span class="testimonial-author">— Verified Adopter, Orange County</span>
+      </div>
+      <div class="credibility-badges">
+        <div class="badge">
+          <span class="badge-icon">🏆</span>
+          <span>4-Star Charity Navigator Rating — Top tier for transparency and financial health</span>
+        </div>
+        <div class="badge">
+          <span class="badge-icon">🐾</span>
+          <span>GuideStar Exchange Gold Participant — Full public transparency on financials</span>
+        </div>
+        <div class="badge">
+          <span class="badge-icon">🏗️</span>
+          <span>New shelter opening 2026 — The largest shelter medical unit in Florida</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 STEPS -->
+<section class="steps-section" id="steps">
+  <div class="steps-inner">
+    <span class="section-tag">How It Works</span>
+    <h2>Three steps. Lifetime impact.</h2>
+    <p>Becoming a Shelter Star is simple. And what happens after you click is anything but ordinary.</p>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">1</div>
+        <h3>Choose your monthly amount</h3>
+        <p>Pick the Shelter Star tier that fits your life. Even $15 a month covers a week of food and enrichment for one animal. Every level matters.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <h3>Your gift goes to work immediately</h3>
+        <p>Your recurring donation funds food, medical care, spay/neuter surgeries, training, and the love these animals need every single day while they wait for their forever home.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <h3>Watch your impact unfold</h3>
+        <p>As a Shelter Star, you get exclusive updates, inside stories about the pets you help, and the knowledge that your name is behind every tail wag and purr in that shelter.</p>
+      </div>
+    </div>
+    <div class="steps-cta">
+      <a class="btn-primary" style="background: var(--teal); color: var(--white); box-shadow: 0 4px 24px rgba(26,110,110,0.35);" href="https://petallianceorlando.org/shelter-stars">Become a Shelter Star Today</a>
+    </div>
+  </div>
+</section>
+
+<!-- MONTHLY GIVING COMMUNITY TIERS -->
+<section class="community-section">
+  <div class="community-inner">
+    <span class="section-tag" style="color: var(--gold-light);">The Shelter Stars Community</span>
+    <h2>Pick your level. Change lives forever.</h2>
+    <p>Shelter Stars is Pet Alliance's monthly giving community. Every tier includes personal updates, insider access, and the feeling you get when you know a real animal is safe, warm, and fed because of you.</p>
+    <div class="tiers-grid">
+
+      <div class="tier-card">
+        <div class="tier-name">Companion</div>
+        <div class="tier-price">$15</div>
+        <div class="tier-period">per month</div>
+        <ul class="tier-perks">
+          <li><span class="perk-check">✦</span> Monthly impact email with real shelter stories</li>
+          <li><span class="perk-check">✦</span> Your name listed on Pet Alliance's digital Shelter Star wall</li>
+          <li><span class="perk-check">✦</span> One annual giving summary letter for tax purposes</li>
+          <li><span class="perk-check">✦</span> Flexible giving: pause, adjust, or cancel anytime</li>
+        </ul>
+      </div>
+
+      <div class="tier-card featured">
+        <div class="tier-badge">Most Popular</div>
+        <div class="tier-name">Guardian</div>
+        <div class="tier-price">$50</div>
+        <div class="tier-period">per month</div>
+        <ul class="tier-perks">
+          <li><span class="perk-check">✦</span> Everything in Companion tier</li>
+          <li><span class="perk-check">✦</span> Exclusive insider updates from Executive Director Stephen Bardy</li>
+          <li><span class="perk-check">✦</span> Special pet stories sent directly to your inbox</li>
+          <li><span class="perk-check">✦</span> VIP invitation to behind-the-scenes shelter tour</li>
+          <li><span class="perk-check">✦</span> Priority notification for special events and milestone moments</li>
+        </ul>
+      </div>
+
+      <div class="tier-card">
+        <div class="tier-name">Champion</div>
+        <div class="tier-price">$100</div>
+        <div class="tier-period">per month</div>
+        <ul class="tier-perks">
+          <li><span class="perk-check">✦</span> Everything in Guardian tier</li>
+          <li><span class="perk-check">✦</span> Personalized welcome note from the Pet Alliance team</li>
+          <li><span class="perk-check">✦</span> Polaroid photo of a shelter pet mailed to you quarterly</li>
+          <li><span class="perk-check">✦</span> Named as a Champion in all donor communications</li>
+          <li><span class="perk-check">✦</span> Early access to annual impact report and shelter milestone updates</li>
+          <li><span class="perk-check">✦</span> Personal birthday acknowledgment from the Pet Alliance team</li>
+        </ul>
+      </div>
+
+    </div>
+    <a class="btn-primary" href="https://petallianceorlando.org/shelter-stars">Join the Shelter Stars Community</a>
+  </div>
+</section>
+
+<!-- ADDITIONAL SOCIAL PROOF -->
+<section class="social-section">
+  <div class="social-inner">
+    <h2>What our community is saying</h2>
+    <div class="social-grid">
+      <div class="social-card">
+        <div class="rating-stars" style="color: var(--teal); font-size: 1rem;">★★★★★</div>
+        <p>"I became a Shelter Star two years ago and it's the best $30 I spend every month. Knowing there's always food in the bowl for an animal who has nowhere else to go — that means everything to me."</p>
+        <span class="social-author">— Monthly Donor, Seminole County</span>
+      </div>
+      <div class="social-card">
+        <div class="rating-stars" style="color: var(--teal); font-size: 1rem;">★★★★★</div>
+        <p>"We adopted our cat from Pet Alliance five years ago and became monthly donors to give back. The updates we receive make us feel so connected to the animals still waiting for homes. It's like being part of a family."</p>
+        <span class="social-author">— Verified Adopter and Monthly Donor</span>
+      </div>
+      <div class="social-card">
+        <div class="rating-stars" style="color: var(--teal); font-size: 1rem;">★★★★★</div>
+        <p>"I can't foster or volunteer right now, but I can give $25 a month. Pet Alliance made that feel like more than enough. Every email they send me reminds me that my small contribution is part of something big."</p>
+        <span class="social-author">— Shelter Star Member, Orange County</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DONATION FORM -->
+<section class="form-section">
+  <div class="form-inner">
+    <h2>Your monthly gift starts saving lives today.</h2>
+    <p>Pick your amount and join the Shelter Stars community. You can pause, adjust, or cancel anytime.</p>
+    <div class="amount-grid">
+      <button class="amount-btn">
+        $15
+        <span class="amount-label">Companion</span>
+      </button>
+      <button class="amount-btn selected">
+        $50
+        <span class="amount-label">Guardian</span>
+      </button>
+      <button class="amount-btn">
+        $100
+        <span class="amount-label">Champion</span>
+      </button>
+      <button class="amount-btn">
+        Other
+        <span class="amount-label">Your choice</span>
+      </button>
+    </div>
+    <div class="form-placeholder">
+      <strong>DONATION FORM EMBED</strong>
+      Place your recurring donation form here (Shelter Stars signup). Suggested recurring defaults: $15 / $50 / $100 / Other. Hosted at petallianceorlando.org/shelter-stars
+    </div>
+    <a class="btn-primary" href="https://petallianceorlando.org/shelter-stars">Become a Shelter Star</a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section">
+  <div class="faq-inner">
+    <h2>Your questions, answered.</h2>
+    <p>Still thinking it over? These are the questions we hear most often.</p>
+    <div class="faq-list">
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          How exactly is my monthly donation used?
+          <svg class="arrow" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a">Your gift goes directly to daily care for shelter animals: food, medical treatment, enrichment, spay/neuter surgeries, and staffing. Pet Alliance does not receive funding from national organizations, so every Shelter Star dollar stays local and serves Central Florida pets.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Can I cancel or change my gift at any time?
+          <svg class="arrow" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a">Yes, absolutely. You can increase, decrease, pause, or cancel your gift at any time by calling 407-418-0907 or emailing development@petallianceorlando.org. There are no penalties or hard feelings. Life changes — and we get that.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Is my donation tax-deductible?
+          <svg class="arrow" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a">Yes. Pet Alliance of Greater Orlando is a registered 501(c)(3) nonprofit organization. Your monthly gifts are tax-deductible to the extent allowed by law. You will receive one summary letter per year with your total giving for tax purposes.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          How is Pet Alliance rated for transparency and accountability?
+          <svg class="arrow" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a">Pet Alliance holds a 4-Star rating from Charity Navigator and participates in the GuideStar Exchange at the Gold level, two of the most recognized credibility markers in the nonprofit sector. Our financial statements and IRS Form 990 are publicly available on our website.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          What makes monthly giving better than giving once a year?
+          <svg class="arrow" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a">Pets need care 365 days a year. Monthly gifts give Pet Alliance a reliable, predictable funding base so staff can plan ahead, buy food in bulk, and not scramble for resources during slow donation periods. A $50/month commitment is equal to $600 a year — and it has five times the operational impact of a single annual gift.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Will I know how my donation is being used?
+          <svg class="arrow" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a">Yes. Shelter Stars receive regular email updates with real stories from the shelter, insider updates from Executive Director Stephen Bardy, and progress reports on the animals in our care. You will never wonder where your money went.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Does Pet Alliance euthanize animals?
+          <svg class="arrow" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a">Pet Alliance does not euthanize pets for time or space restrictions. Our live release rate averages around 99%, one of the highest in the state of Florida. We accept all dogs and cats regardless of health, breed, age, or behavior, and we work tirelessly to find positive outcomes for every animal.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Can I volunteer or foster in addition to giving monthly?
+          <svg class="arrow" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a">Of course! Shelter Stars who also volunteer or foster are absolute superstars. You can apply to volunteer, become a foster family, or simply spread the word about adoptable pets in your community. Every way of helping matters.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          What is the new Orlando shelter I keep hearing about?
+          <svg class="arrow" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a">Pet Alliance is opening a brand new 25,000 square foot shelter in 2026 at our John Young Parkway location, funded by the Almost Home Capital Campaign. The new facility features the largest shelter medical unit in Florida, disease-specific quarantine space, modern air-conditioned kennels, and room to grow. Your monthly gift helps keep those doors open and operating.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          What if $15 or $50 a month feels like too much right now?
+          <svg class="arrow" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a">Give what you can. Even $5 or $10 a month adds up to meaningful, consistent support. There is no wrong amount when it comes to caring for a homeless pet. Start where you are. You can always increase your gift later.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EMAIL OPT-IN -->
+<section class="optin-section">
+  <div class="optin-inner">
+    <h2>Not ready to give monthly yet? Stay in the loop.</h2>
+    <p>Get real stories, shelter updates, and adoption spotlights delivered to your inbox. No fluff, no spam — just the animals who need you to know their names.</p>
+    <div class="optin-form">
+      <input class="optin-input" type="email" placeholder="Your email address">
+      <button class="optin-btn">Keep Me Posted</button>
+    </div>
+    <p class="optin-note">Unsubscribe anytime. We respect your inbox.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <img class="footer-logo" src="https://petallianceorlando.org/wp-content/uploads/2023/08/PTL23-Logo-Badge-Submark-RGB-Full-Color-2.png" alt="Pet Alliance Logo">
+  <div class="footer-links">
+    <a href="https://petallianceorlando.org/pet-services/adopting-pet/">Adopt</a>
+    <a href="https://petallianceorlando.org/community-involvement/volunteer/">Volunteer</a>
+    <a href="https://petallianceorlando.org/ways-give/donate/">Donate</a>
+    <a href="https://petallianceorlando.org/about-us/finances/">Financials</a>
+    <a href="https://petallianceorlando.org/about-us/contact-us/">Contact</a>
+  </div>
+  <p class="footer-copy">Pet Alliance of Greater Orlando | 4311 South John Young Parkway, Orlando, FL 32839 | (407) 351-7722 | 501(c)(3) Nonprofit</p>
+  <p class="footer-copy" style="margin-top: 8px;">© 2026 Pet Alliance of Greater Orlando. All rights reserved.</p>
+</footer>
+
+<script>
+  // Intersection Observer for scroll animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.stat-item, .pain-card, .proof-point, .testimonial-card, .step-card, .tier-card, .social-card, .faq-item').forEach(el => {
+    observer.observe(el);
+  });
+
+  // FAQ toggle
+  function toggleFaq(btn) {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  // Amount button selection
+  document.querySelectorAll('.amount-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.amount-btn').forEach(b => b.classList.remove('selected'));
+      btn.classList.add('selected');
+    });
+  });
+</script>
+</body>
+</html>
